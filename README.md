@@ -173,7 +173,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ●	Why is the D flip-flop also called a 'delay' element?
 
-●	How is a T flip-flop derived from a JK flip-flop?<img width="1902" height="1012" alt="DE EXP-5" src="https://github.com/user-attachments/assets/393c35fe-8df9-4a17-a6a5-e3c70a16c6aa" />
+●	How is a T flip-flop derived from a JK flip-flop?
 
 
 ●	What is the characteristic equation of a T flip-flop, and what does it mean when T = 1?
